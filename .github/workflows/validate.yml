@@ -1,0 +1,84 @@
+name: Validate agent-collab
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+env:
+  PYTHONUTF8: '1'
+  PYTHONDONTWRITEBYTECODE: '1'
+
+jobs:
+  validate:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          # setup-python has a 3.9 build for 24.04, but not for 26.04.
+          - os: ubuntu-24.04
+            python: '3.9'
+          - os: ubuntu-latest
+            python: '3.13'
+          - os: macos-latest
+            python: '3.13'
+          - os: windows-latest
+            python: '3.9'
+          - os: windows-latest
+            python: '3.13'
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Static and schema checks
+        run: python -B tests/lint_agent_collab.py
+      - name: Offline integration tests
+        run: python -B -m unittest discover -s tests -p 'test*.py' -v
+      - name: Offline bundle CLI build, verify, install, recover and rollback
+        shell: python {0}
+        run: |
+          import json
+          from pathlib import Path
+          import subprocess
+          import sys
+          import tempfile
+
+          root = Path.cwd().resolve()
+          package = root / 'ac_package.py'
+
+          def command(*arguments):
+              result = subprocess.run(
+                  [sys.executable, '-B', str(package), *map(str, arguments)],
+                  capture_output=True, text=True, encoding='utf-8', timeout=60,
+              )
+              if result.returncode:
+                  raise RuntimeError(result.stderr or result.stdout)
+              return json.loads(result.stdout)
+
+          with tempfile.TemporaryDirectory(prefix='ac-release-smoke-') as temporary:
+              directory = Path(temporary).resolve()
+              first, second = directory / 'first.zip', directory / 'second.zip'
+              command('build', root, first)
+              command('build', root, second)
+              assert first.read_bytes() == second.read_bytes(), 'Bundle is not deterministic'
+              manifest = command('verify', first)
+              assert {'LICENSE', 'UPSTREAM.json', 'agent-collab', 'SKILL.md', 'COLLABORATION.md'} <= set(manifest['files'])
+              target = directory / 'agent-collab'
+              target.mkdir()
+              (target / 'previous.txt').write_text('previous installation', encoding='utf-8')
+              installed = command('install', first, target)
+              assert Path(installed['backup']).is_dir(), 'Previous directory was not preserved'
+              result = subprocess.run(
+                  [sys.executable, '-B', str(target / 'agent-collab'), '--help'],
+                  capture_output=True, text=True, encoding='utf-8', timeout=30,
+              )
+              assert result.returncode == 0, result.stderr
+              assert command('recover', target)['status'] == 'nothing_to_recover'
+              assert command('rollback', target)['status'] == 'rolled_back'
+              assert (target / 'previous.txt').read_text(encoding='utf-8') == 'previous installation'
+              assert not (target / 'cast.py').exists(), 'Rollback left the replacement installed'
+          print('Offline bundle CLI smoke passed; no model or personal installation used.')

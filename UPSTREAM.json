@@ -1,0 +1,22 @@
+{
+  "repository": "https://github.com/KKKKhazix/khazix-skills",
+  "commit": "d7d6b2b20e6372e9be012d57897b7113d49b4f96",
+  "imported_on": "2026-12-10",
+  "source_path": "agent-cast/",
+  "license": "MIT",
+  "baseline_files_sha256": {
+    "agent-cast/cast.py": "f5aa7b4e70d87441b6f14731dff3525ad17b1fab75e1430751cf1dbb8ded6fb0",
+    "agent-cast/agents.json": "d018149cf2c93e7412ef64a063a4501830e739851c27cae3f1c249e11e08081c",
+    "agent-cast/README.md": "ed8e36b406cad4537553f432bc0c5ddc4d262280a1ceeba3093d042d92aee1e1",
+    "agent-cast/SKILL.md": "1f0caca61b9d7022bebd6ede818635d33f139a8dd33d95683da4813807acf9f6",
+    "agent-cast/scenes/work.md": "bee86dbf1c236be533d02e2b30afb8bcabaca364704128ec84cfcc66cbe50977",
+    "agent-cast/scenes/check.md": "52e4ea011189c44660ab4416898795e2784116a217c1a9e7549ce5a1e4609d4e",
+    "agent-cast/scenes/plan.md": "2cddd731b7c1bd53140775ea8c3032f8845c8239473973c676c49c915d468fcd",
+    "agent-cast/scenes/review.md": "40900747c46ade6a7ebcc990a356fe576f355140f72f76625db7756e8c5ad185",
+    "agent-cast/scenes/ask.md": "68bfb1dbee95d244120380a80a211c828e8792153f0c21088592e9ac8bd5d539",
+    "agent-cast/references/extend.md": "c8d860807bcf5e640414f38c6b4e456dffd474f00a9c13e672570910a180b541",
+    "tests/test_agent_cast.py": "f19fd2822702c92db8797965edc6ccec014e6a74cfbf626027b271dbda978edb",
+    "tests/lint_agent_cast.py": "8ba5dbaaf982de8e345d80be2f03818d6c5ae2b8e824bed1fe2bf7aaa54532ea",
+    "LICENSE": "b7f53d07ea4ae2eef26a4f8b28cb7d4df95586e2aa713df408f1ffde9f5a0fea"
+  }
+}

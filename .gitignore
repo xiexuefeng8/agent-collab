@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+.pytest_cache/
+.coverage
+htmlcov/
+.env
+.env.*
+*.secret.env
+.local/
+.superpowers/
+dist/

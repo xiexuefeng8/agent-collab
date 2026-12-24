@@ -1,0 +1,293 @@
+{
+  "schema": "ac-evaluation-design-fixture/v1",
+  "synthetic": true,
+  "description": "Design example only. IDs and digests abbreviated. All plans explicitly select A, B and C. One row per planned slot and exactly one attempt per slot here. claim_issue_ids retains repeated claim mappings. Each case has its own issue namespace.",
+  "cases": [
+    {
+      "case_id": "T1",
+      "round_no": 1,
+      "purpose": "discovery",
+      "scene": "review",
+      "source_digest": "S1",
+      "review_input_digest": "Q1",
+      "issue_verdicts": {
+        "I1": "confirmed",
+        "I2": "confirmed",
+        "I3": "confirmed",
+        "I4": "refuted"
+      },
+      "attempts": [
+        {
+          "slot_id": "T1A-slot",
+          "attempt_no": 1,
+          "batch_id": "T1-batch",
+          "attempt_id": "T1A",
+          "member": "A",
+          "backend_started": true,
+          "status": "succeeded",
+          "comparable_input": true,
+          "complete_materials": true,
+          "admissible_answer": true,
+          "claim_issue_ids": [
+            "I1",
+            "I2",
+            "I2"
+          ],
+          "wall_seconds": 9,
+          "cost_usd": 0.05
+        },
+        {
+          "slot_id": "T1B-slot",
+          "attempt_no": 1,
+          "batch_id": "T1-batch",
+          "attempt_id": "T1B",
+          "member": "B",
+          "backend_started": true,
+          "status": "succeeded",
+          "comparable_input": true,
+          "complete_materials": true,
+          "admissible_answer": true,
+          "claim_issue_ids": [
+            "I2",
+            "I3"
+          ],
+          "wall_seconds": 16,
+          "cost_usd": 0.08
+        },
+        {
+          "slot_id": "T1C-slot",
+          "attempt_no": 1,
+          "batch_id": "T1-batch",
+          "attempt_id": "T1C",
+          "member": "C",
+          "backend_started": true,
+          "status": "succeeded",
+          "comparable_input": true,
+          "complete_materials": true,
+          "admissible_answer": true,
+          "claim_issue_ids": [
+            "I2",
+            "I4"
+          ],
+          "wall_seconds": 23,
+          "cost_usd": 0.1
+        }
+      ]
+    },
+    {
+      "case_id": "T2",
+      "round_no": 1,
+      "purpose": "discovery",
+      "scene": "review",
+      "source_digest": "S2",
+      "review_input_digest": "Q2",
+      "issue_verdicts": {
+        "I1": "confirmed",
+        "I2": "refuted",
+        "I3": "confirmed"
+      },
+      "attempts": [
+        {
+          "slot_id": "T2A-slot",
+          "attempt_no": 1,
+          "batch_id": "T2-batch",
+          "attempt_id": "T2A",
+          "member": "A",
+          "backend_started": true,
+          "status": "succeeded",
+          "comparable_input": true,
+          "complete_materials": true,
+          "admissible_answer": true,
+          "claim_issue_ids": [
+            "I1",
+            "I2"
+          ],
+          "wall_seconds": 10,
+          "cost_usd": 0.04
+        },
+        {
+          "slot_id": "T2B-slot",
+          "attempt_no": 1,
+          "batch_id": "T2-batch",
+          "attempt_id": "T2B",
+          "member": "B",
+          "backend_started": true,
+          "status": "succeeded",
+          "comparable_input": true,
+          "complete_materials": true,
+          "admissible_answer": true,
+          "claim_issue_ids": [
+            "I1"
+          ],
+          "wall_seconds": 12,
+          "cost_usd": 0.08
+        },
+        {
+          "slot_id": "T2C-slot",
+          "attempt_no": 1,
+          "batch_id": "T2-batch",
+          "attempt_id": "T2C",
+          "member": "C",
+          "backend_started": true,
+          "status": "succeeded",
+          "comparable_input": true,
+          "complete_materials": true,
+          "admissible_answer": true,
+          "claim_issue_ids": [
+            "I2",
+            "I3"
+          ],
+          "wall_seconds": 9,
+          "cost_usd": null
+        }
+      ]
+    },
+    {
+      "case_id": "T3",
+      "round_no": 1,
+      "purpose": "discovery",
+      "scene": "review",
+      "source_digest": "S3",
+      "review_input_digest": "Q3",
+      "issue_verdicts": {
+        "I1": "confirmed",
+        "I2": "pending"
+      },
+      "attempts": [
+        {
+          "slot_id": "T3A-slot",
+          "attempt_no": 1,
+          "batch_id": "T3-batch",
+          "attempt_id": "T3A",
+          "member": "A",
+          "backend_started": true,
+          "status": "succeeded",
+          "comparable_input": true,
+          "complete_materials": true,
+          "admissible_answer": true,
+          "claim_issue_ids": [
+            "I1",
+            "I2"
+          ],
+          "wall_seconds": 11,
+          "cost_usd": null
+        },
+        {
+          "slot_id": "T3B-slot",
+          "attempt_no": 1,
+          "batch_id": "T3-batch",
+          "attempt_id": "T3B",
+          "member": "B",
+          "backend_started": true,
+          "status": "timed_out",
+          "comparable_input": true,
+          "complete_materials": true,
+          "admissible_answer": false,
+          "claim_issue_ids": [
+            "I2"
+          ],
+          "wall_seconds": 30,
+          "cost_usd": null
+        },
+        {
+          "slot_id": "T3C-slot",
+          "attempt_no": 1,
+          "batch_id": "T3-batch",
+          "attempt_id": "T3C",
+          "member": "C",
+          "backend_started": true,
+          "status": "succeeded",
+          "comparable_input": true,
+          "complete_materials": true,
+          "admissible_answer": true,
+          "claim_issue_ids": [
+            "I1"
+          ],
+          "wall_seconds": 12,
+          "cost_usd": null
+        }
+      ]
+    }
+  ],
+  "verification_items": [
+    {
+      "case_id": "T1",
+      "issue_id": "I1",
+      "round_no": 2,
+      "member": "A",
+      "source_digest": "S1-fixed",
+      "prediction": "fixed",
+      "independent_label": "fixed",
+      "evidence": "Boundary test failed before and passed after the fix."
+    },
+    {
+      "case_id": "T1",
+      "issue_id": "I2",
+      "round_no": 2,
+      "member": "A",
+      "source_digest": "S1-fixed",
+      "prediction": "fixed",
+      "independent_label": "still_open",
+      "evidence": "Second boundary test still failed."
+    },
+    {
+      "case_id": "T2",
+      "issue_id": "I3",
+      "round_no": 2,
+      "member": "C",
+      "source_digest": "S2-next",
+      "prediction": "unverified",
+      "independent_label": null,
+      "evidence": null
+    }
+  ],
+  "expected": {
+    "discovery": {
+      "planned": 9,
+      "started": 9,
+      "delivered": 8,
+      "paired_cases": [
+        "T1",
+        "T2"
+      ],
+      "confirmed_over_decided": {
+        "A": [
+          3,
+          4
+        ],
+        "B": [
+          3,
+          3
+        ],
+        "C": [
+          2,
+          4
+        ]
+      },
+      "confirmed_union": {
+        "A": 3,
+        "AB": 4,
+        "ABC": 5
+      },
+      "increment_C_over_AB": 1,
+      "relative_increment": 0.25,
+      "cases_with_increment_in_pairs": [
+        1,
+        2
+      ],
+      "known_cost_cents": 35,
+      "known_cost_observations": 5
+    },
+    "verification": {
+      "agreed_over_labeled_predictions": [
+        1,
+        2
+      ],
+      "false_fixed": [
+        1,
+        2
+      ],
+      "unverified": 1
+    }
+  }
+}
