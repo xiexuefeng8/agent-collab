@@ -2,9 +2,17 @@
 
 `agent-collab` 是在本机协调多个 AI 助手的命令行工具。支持咨询、独立出方案、审核和限定目录内派活，兼容注册表中的原生 CLI / ACP 接入。当前版本为 **0.8.0**，需要 Python **3.9+**，只依赖标准库。助手 CLI 仍需另行安装和登录。
 
-基于 [KKKKhazix/khazix-skills 的 agent-cast](https://github.com/KKKKhazix/khazix-skills/tree/d7d6b2b20e6372e9be012d57897b7113d49b4f96/agent-cast)，原始提交 `d7d6b2b20e6372e9be012d57897b7113d49b4f96`。保留原 [MIT 许可证](LICENSE)；来源和基线指纹见 [UPSTREAM.json](UPSTREAM.json)。技能名与命令名统一为 `agent-collab`。兼容入口 `python3 cast.py` 和原有配置仍可使用。
+基于 [KKKKhazix/khazix-skills 的 agent-cast](https://github.com/KKKKhazix/khazix-skills/tree/d7d6b2b20e6372e9be012d57897b7113d49b4f96/agent-cast)，原始提交 `d7d6b2b20e6372e9be012d57897b7113d49b4f96`。上游原有代码仍按 MIT 授权，完整声明见 [LICENSE](LICENSE)。来源和基线指纹见 [UPSTREAM.json](UPSTREAM.json)。技能名与命令名统一为 `agent-collab`。兼容入口 `python3 cast.py` 和原有配置仍可使用。
 
 版本变更见 [CHANGELOG.md](CHANGELOG.md)。[SKILL.md](SKILL.md) 和 `agent-collab` 命令都在仓库根目录。将各助手的 `skills/agent-collab` 软链接到仓库根目录即可共享工作区，包括未提交的修改。离线安装包独立更新。0.8.0 支持[只读导出协作状态](references/usage.md#协作状态导出)，可与独立的 `project-handoff` 配合。两者分别安装、分别存储。交接不会自动派发、合并代码或推送远端。
+
+## 使用许可
+
+本版本中 xiexuefeng8 的原创部分采用 [MITNC-1.1 + Commons Clause 1.0](LICENSE)，两项条款同时适用。符合许可条件的个人可免费自用，企业可免费用于内部工作。修改、分享时请保留完整许可和版权声明。
+
+未经另行授权，不得直接转售本工具，也不得向第三方有偿提供价值全部或主要来自本工具功能的产品或服务。MITNC-1.1 对部分 AI 服务提供方及其使用方式另有限制。
+
+此前按 MIT 发布的[旧版](https://github.com/xiexuefeng8/agent-collab/tree/be5ede971029529825ab79bfab5dac792a32c771)仍适用原许可。
 
 ## 第一次使用
 
@@ -287,7 +295,7 @@
 
 ## 离线打包、安装与回滚
 
-发布工具采用允许清单，包含入口、Python 模块、场景、技能说明、变更说明、MIT 许可证和上游来源；不打包个人配置、凭据、运行日志或项目副本。相同源文件生成字节一致的 ZIP。`MANIFEST.json` 记录并核对产品版本，校验每个文件的哈希、大小、模式和本地模块依赖；这能发现损坏，不能认证发布者身份。
+发布工具采用允许清单，包含入口、Python 模块、场景、技能说明、变更说明、完整许可（含上游 MIT 声明）和上游来源；不打包个人配置、凭据、运行日志或项目副本。相同源文件生成字节一致的 ZIP。`MANIFEST.json` 记录并核对产品版本，校验每个文件的哈希、大小、模式和本地模块依赖；这能发现损坏，不能认证发布者身份。
 
 以下 macOS/Linux 示例只在临时目录安装，并先放一个旧版标记验证回滚，不改当前已安装技能：
 
