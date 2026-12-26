@@ -391,4 +391,4 @@ cat "$probe_dir/acp-probe.txt"
 
 ### 来源
 
-本项目基于 [KKKKhazix/khazix-skills 的 agent-cast](https://github.com/KKKKhazix/khazix-skills/tree/main/agent-cast)，原始提交 `d7d6b2b20e6372e9be012d57897b7113d49b4f96`，上游原有代码保留 MIT 授权与版权声明。xiexuefeng8 的原创部分采用 MITNC-1.1 + Commons Clause 1.0。源码根目录及发布包均附完整许可 `LICENSE` 和来源记录 `UPSTREAM.json`。交接技能另行安装。
+本项目基于 [KKKKhazix/khazix-skills 的 agent-cast](https://github.com/KKKKhazix/khazix-skills/tree/main/agent-cast)，原始提交 `d7d6b2b20e6372e9be012d57897b7113d49b4f96`，上游原有代码保留 MIT 授权与版权声明。SnowPeakAILab 的原创部分采用 MITNC-1.1 + Commons Clause 1.0。源码根目录及发布包均附完整许可 `LICENSE` 和来源记录 `UPSTREAM.json`。交接技能另行安装。

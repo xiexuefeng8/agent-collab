@@ -4,7 +4,7 @@ Custom source-available license
 Scope
 -----
 
-This license covers the original contributions of xiexuefeng8 in this
+This license covers the original contributions of SnowPeakAILab in this
 distribution of agent-collab. Third-party material remains under its own
 license. This notice does not change the terms of copies previously
 released under MIT, including the version at commit
@@ -27,7 +27,7 @@ MIT + No Capture License (MITNC-1.1)
 SPDX-License-Identifier: LicenseRef-MITNC-1.1
 Source-Available License (Not OSI Open Source)
 
-Copyright (c) 2026 xiexuefeng8
+Copyright (c) 2026 SnowPeakAILab
 
 Subject to the exclusions and conditions below (including Section 2(e)),
 permission is hereby granted, free of charge, to any person or entity
@@ -156,7 +156,7 @@ For purposes of the foregoing, “Sell” means practicing any or all of the rig
 
 Software: agent-collab (as defined in Scope above)
 License: MIT + No Capture License (MITNC-1.1)
-Licensor: xiexuefeng8
+Licensor: SnowPeakAILab
 
 Third-party notice — agent-cast (MIT)
 -------------------------------------

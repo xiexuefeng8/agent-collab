@@ -8,11 +8,11 @@
 
 ## 使用许可
 
-本版本中 xiexuefeng8 的原创部分采用 [MITNC-1.1 + Commons Clause 1.0](LICENSE)，两项条款同时适用。符合许可条件的个人可免费自用，企业可免费用于内部工作。修改、分享时请保留完整许可和版权声明。
+本版本中 SnowPeakAILab 的原创部分采用 [MITNC-1.1 + Commons Clause 1.0](LICENSE)，两项条款同时适用。符合许可条件的个人可免费自用，企业可免费用于内部工作。修改、分享时请保留完整许可和版权声明。
 
 未经另行授权，不得直接转售本工具，也不得向第三方有偿提供价值全部或主要来自本工具功能的产品或服务。MITNC-1.1 对部分 AI 服务提供方及其使用方式另有限制。
 
-此前按 MIT 发布的[旧版](https://github.com/xiexuefeng8/agent-collab/tree/be5ede971029529825ab79bfab5dac792a32c771)仍适用原许可。
+此前按 MIT 发布的[旧版](https://github.com/SnowPeakAILab/agent-collab/tree/be5ede971029529825ab79bfab5dac792a32c771)仍适用原许可。
 
 ## 第一次使用
 
@@ -22,7 +22,7 @@
 
 看到可邀请的成员和分享范围，说明本机预览已通过。真实协作还需安装并登录对应的命令行工具。实际请求会使用相应账号的额度，可能将文件内容发送到受邀方的模型服务。即使只读，也请先检查整个项目，包括 Git 忽略的文件。
 
-[操作手册](references/usage.md) · [DSH 工具调用验收](references/usage.md#dsh-工具调用验收) · [反馈问题](https://github.com/xiexuefeng8/agent-collab/issues)
+[操作手册](references/usage.md) · [DSH 工具调用验收](references/usage.md#dsh-工具调用验收) · [反馈问题](https://github.com/SnowPeakAILab/agent-collab/issues)
 
 反馈时只提供系统、版本、复现步骤和已脱敏的现象。请勿提交密钥、真实项目文件或完整日志。
 
